@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Yuvraj 👋
 
-<!--
-**yuvraj5112005/yuvraj5112005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Java & DSA Learner
+💻 Exploring Software Development
+🔥 Strong in OOPs Concepts
+🌱 Currently learning Java Development and Data Structures
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java
+* OOPs
+* DSA
+* Git & GitHub
+
+## Goals
+
+* Improve Problem Solving
+* Build Java Projects
+* Become a Software Developer
